@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    font-family: monospace;
+    font-size: 18px;
+}
+header {
+    position: fixed;
+    top: 0;             
+    width: 100%;
+    background-color: rgb(181, 81, 81);
+    text-align: center;
+    padding: 1em 0;
+    z-index: 100;
+}
+a{
+    color: black;
+}
+
+.blog{
+    
+width: 100%;
+background-color: #d5ece9;
+padding: 1em ;
+
+}
+
+.blog article{
+    width: 100%;
+    margin: 0.8em auto;
+    padding: 0.8em;
+    border-radius: 10px;
+}
+main {
+    margin-top: 140px; 
+}
+
+
+main .hero{
+    position: relative;
+background-color: black;
+width: 100%;
+
+}
+
+
+main {
+    margin-top: 160px; /* ca să nu intre sub header */
+}
+
+.blog article {
+    background-color: #b97070;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.blog article img {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: block;
+}
+
+.blog article img {
+    width: 100%;
+    max-width: 300px;   
+    height: auto;      
+    display: block;
+    margin: 10px auto;
+}
+.article-images {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.blog article img {
+     
+    object-fit: cover; 
+    
+        display: flex;
+    gap: 6px;            
+    margin-top: 15px;
+     flex: 1;           
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+h1 {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  text-align: center;
+  font-size: 8px;
+  color: rgb(20, 0, 135);
+  margin-bottom: 10px;
+ 
+  background-size: cover;
+  background-position: center;
+  padding: 40px 0;
+  border-radius: 15px;
+}
